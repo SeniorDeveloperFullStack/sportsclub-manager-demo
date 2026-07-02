@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SportsClub Manager — Premium Club Operations System</title>
+  <meta name="description" content="A fashion-forward sport-agnostic club management demo for replacing spreadsheet chaos with one source of truth for coaches, players, attendance, payments, and schedules." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="orb orb-one"></div>
+  <div class="orb orb-two"></div>
+  <div class="orb orb-three"></div>
+
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-block">
+        <div class="brand-mark"><span>SC</span></div>
+        <div>
+          <strong>SportsClub</strong>
+          <small>Manager Studio</small>
+        </div>
+      </div>
+
+      <div class="sidebar-promo">
+        <span class="mini-label">Portfolio demo</span>
+        <h2>Club ops, designed like a premium sports brand.</h2>
+        <p>Basketball sample data. Volleyball-ready operating model.</p>
+      </div>
+
+      <nav class="nav" id="nav">
+        <button class="nav-item active" data-page="dashboard"><span>Overview</span><b>01</b></button>
+        <button class="nav-item" data-page="lookbook"><span>Lookbook UI</span><b>02</b></button>
+        <button class="nav-item" data-page="members"><span>Members</span><b>03</b></button>
+        <button class="nav-item" data-page="teams"><span>Teams</span><b>04</b></button>
+        <button class="nav-item" data-page="schedule"><span>Training Schedule</span><b>05</b></button>
+        <button class="nav-item" data-page="attendance"><span>Coach Attendance</span><b>06</b></button>
+        <button class="nav-item" data-page="payments"><span>Payments</span><b>07</b></button>
+        <button class="nav-item" data-page="substitution"><span>Substitution</span><b>08</b></button>
+        <button class="nav-item" data-page="documents"><span>Documents</span><b>09</b></button>
+        <button class="nav-item" data-page="notifications"><span>Notifications</span><b>10</b></button>
+        <button class="nav-item" data-page="architecture"><span>Architecture</span><b>11</b></button>
+        <button class="nav-item" data-page="volleyball"><span>Volleyball Fit</span><b>12</b></button>
+      </nav>
+
+      <div class="sidebar-card">
+        <span class="mini-label">Client proof</span>
+        <p>Shows system thinking: one source of truth, role-based access, coach workflow, admin visibility.</p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn">☰</button>
+        <div class="page-heading">
+          <span class="mini-label">Basketball sample data · sport-agnostic system</span>
+          <h1 id="pageTitle">Overview</h1>
+        </div>
+        <div class="top-actions">
+          <div class="role-switcher" aria-label="Demo role switcher">
+            <button class="role-btn active" data-role="Admin">Admin</button>
+            <button class="role-btn" data-role="Coach">Coach</button>
+            <button class="role-btn" data-role="Player">Player</button>
+          </div>
+          <button class="copy-btn" id="copyPitch">Copy demo wording</button>
+        </div>
+      </header>
+
+      <section class="hero runway-card">
+        <div class="hero-copy">
+          <div class="hero-kicker">
+            <span>Replacing spreadsheet chaos</span>
+            <span>Responsive PWA concept</span>
+          </div>
+          <h2>One premium operating system for members, coaches, attendance, payments, and schedules.</h2>
+          <p>The sample club uses basketball, but the workflow model directly adapts to a volleyball club: shared database, coach mobile flow, admin dashboard, payments, documents, and schedule-change notifications.</p>
+          <div class="hero-actions">
+            <button class="primary" data-jump="attendance">View coach mobile flow</button>
+            <button class="secondary" data-jump="architecture">View system approach</button>
+          </div>
+        </div>
+
+        <div class="editorial-board" aria-label="Basketball fashion dashboard collage">
+          <article class="photo-card hero-photo tall">
+            <div class="photo-overlay">
+              <span>Game-day operations</span>
+              <strong>6 trainings today</strong>
+            </div>
+          </article>
+          <article class="photo-card outfit-card">
+            <div class="mini-jersey"></div>
+            <div class="mini-shoe"></div>
+            <div class="mini-ball"></div>
+            <strong>Club culture layer</strong>
+          </article>
+          <article class="stat-float orange"><span>92%</span><small>attendance</small></article>
+          <article class="stat-float black"><span>18</span><small>unpaid</small></article>
+          <article class="photo-card court-card wide">
+            <div class="court-lines"></div>
+            <div class="ball-large"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page active" id="dashboard" data-title="Overview">
+        <div class="section-title">
+          <div>
+            <span class="mini-label">Executive view</span>
+            <h2>Club operations dashboard</h2>
+          </div>
+          <p>Built to replace scattered Excel sheets with real-time visibility for management and coaches.</p>
+        </div>
+
+        <div class="kpi-grid">
+          <article class="kpi-card premium"><span>Total players</span><strong>186</strong><small>+12 this season</small></article>
+          <article class="kpi-card"><span>Active teams</span><strong>9</strong><small>U12 to Senior</small></article>
+          <article class="kpi-card"><span>Today’s sessions</span><strong>6</strong><small>3 training venues</small></article>
+          <article class="kpi-card"><span>Attendance</span><strong>92%</strong><small>last 30 days</small></article>
+          <article class="kpi-card alert"><span>Unpaid members</span><strong>18</strong><small>needs follow-up</small></article>
+          <article class="kpi-card"><span>Substitutions</span><strong>4</strong><small>2 pending approval</small></article>
+        </div>
+
+        <div class="dashboard-grid">
+          <article class="panel wide-panel">
+            <div class="panel-head">
+              <div><span class="mini-label">Training control</span><h3>Upcoming sessions</h3></div>
+              <button class="tiny-btn">+ Add session</button>
+            </div>
+            <div class="session-list" id="sessionList"></div>
+          </article>
+
+          <article class="panel fashion-panel">
+            <div class="panel-head simple"><div><span class="mini-label">Premium visual layer</span><h3>Club identity mood</h3></div></div>
+            <div class="fashion-mosaic small">
+              <div class="mosaic-tile photo-a"></div>
+              <div class="mosaic-tile jersey-art"></div>
+              <div class="mosaic-tile sneaker-art"></div>
+              <div class="mosaic-tile photo-b"></div>
+            </div>
+            <p class="muted">The product feels like modern basketball culture, but the system underneath is serious club administration.</p>
+          </article>
+
+          <article class="panel chart-panel">
+            <div class="panel-head simple"><div><span class="mini-label">Attendance trend</span><h3>Last 6 sessions</h3></div></div>
+            <div class="bars" id="bars"></div>
+          </article>
+
+          <article class="panel source-panel">
+            <span class="mini-label">System principle</span>
+            <h3>No more version conflicts between coaches.</h3>
+            <p>Every member, payment, attendance record, document, and schedule change lives in one central database instead of drifting across spreadsheets.</p>
+            <div class="flow-row"><span>Excel</span><b>→</b><span>Central DB</span><b>→</b><span>Admin + Coach Views</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page" id="lookbook" data-title="Lookbook UI">
+        <div class="section-title">
+          <div><span class="mini-label">Fashion reference applied to software</span><h2>Basketball lookbook meets SaaS dashboard</h2></div>
+          <p>More visual energy, without losing the serious business workflow the client needs.</p>
+        </div>
+        <div class="lookbook-hero">
+          <div class="lookbook-copy">
+            <span class="mini-label">Visual story</span>
+            <h3>Not a plain admin panel. A premium club operations experience.</h3>
+            <p>The UI uses editorial cards, court textures, jersey shapes, warm orange highlights, image-led panels, and dashboard clarity. It should feel memorable to the client while still being useful for coaches and management.</p>
+          </div>
+          <div class="lookbook-grid">
+            <article class="look-card img-one"><span>Training culture</span></article>
+            <article class="look-card outfit"><span>Kit & identity</span></article>
+            <article class="look-card img-two"><span>Coach workflow</span></article>
+            <article class="look-card court"><span>Game-day energy</span></article>
+            <article class="look-card stat"><strong>One source</strong><span>truth layer</span></article>
+            <article class="look-card img-three"><span>Mobile-first</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="members" data-title="Members">
+        <div class="section-title"><div><span class="mini-label">Centralized records</span><h2>Members and profiles</h2></div><p>Search, roles, teams, payment status, and GDPR acceptance in one place.</p></div>
+        <div class="content-grid two-one">
+          <article class="panel table-panel">
+            <div class="toolbar"><input id="memberSearch" placeholder="Search members, teams, roles..." /><button class="tiny-btn">Import Excel</button></div>
+            <div class="table-wrap"><table><thead><tr><th>Name</th><th>Team</th><th>Role</th><th>Payment</th><th>GDPR</th><th>Attendance</th></tr></thead><tbody id="memberRows"></tbody></table></div>
+          </article>
+          <article class="profile-card panel">
+            <div class="profile-photo"></div>
+            <span class="mini-label">Featured player</span>
+            <h3>Ariana Brooks</h3>
+            <p>U16 Eagles · Guard · 96% attendance · payment up to date</p>
+            <div class="profile-metrics"><span>12 sessions</span><span>2 documents</span><span>GDPR accepted</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page" id="teams" data-title="Teams">
+        <div class="section-title"><div><span class="mini-label">Team structure</span><h2>Teams, coaches, and venues</h2></div><p>Designed for multiple training locations and coach assignments.</p></div>
+        <div class="team-grid" id="teamCards"></div>
+      </section>
+
+      <section class="page" id="schedule" data-title="Training Schedule">
+        <div class="section-title"><div><span class="mini-label">Calendar control</span><h2>Training schedule</h2></div><p>Clear dates, venues, coach assignments, and change status.</p></div>
+        <div class="timeline" id="scheduleRows"></div>
+      </section>
+
+      <section class="page" id="attendance" data-title="Coach Attendance">
+        <div class="section-title"><div><span class="mini-label">Mobile coach workflow</span><h2>Attendance from the training floor</h2></div><p>The most important operational proof: coaches can mark attendance fast from their phones.</p></div>
+        <div class="attendance-layout">
+          <article class="phone-shell">
+            <div class="phone-top"></div>
+            <div class="phone-screen">
+              <div class="phone-banner"><span>Today · Court A</span><strong>U16 Eagles Training</strong><small>Coach Mira Santos</small></div>
+              <div id="attendanceRows"></div>
+              <button class="primary full">Submit attendance</button>
+            </div>
+          </article>
+          <article class="panel workflow-panel">
+            <span class="mini-label">Why this matters</span>
+            <h3>Every coach updates the same source of truth.</h3>
+            <p>Attendance is no longer kept in separate files or private notes. Coaches submit records from mobile, and management sees statistics immediately.</p>
+            <div class="workflow-steps">
+              <div><b>1</b><span>Select training</span></div>
+              <div><b>2</b><span>Mark players</span></div>
+              <div><b>3</b><span>Submit records</span></div>
+              <div><b>4</b><span>Dashboard updates</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page" id="payments" data-title="Payments">
+        <div class="section-title"><div><span class="mini-label">Payment visibility</span><h2>Payment status management</h2></div><p>No real payment gateway in demo; the MVP proves tracking, filtering, and follow-up workflow.</p></div>
+        <div class="cards-list" id="paymentCards"></div>
+      </section>
+
+      <section class="page" id="substitution" data-title="Substitution">
+        <div class="section-title"><div><span class="mini-label">Coach operations</span><h2>Coach substitution workflow</h2></div><p>A dedicated feature from the JD, shown as a real workflow instead of a checkbox feature.</p></div>
+        <div class="sub-grid" id="subCards"></div>
+      </section>
+
+      <section class="page" id="documents" data-title="Documents">
+        <div class="section-title"><div><span class="mini-label">Document center</span><h2>Club documents and compliance</h2></div><p>Forms, policies, payment reports, medical notes, and coach guides organized by role.</p></div>
+        <div class="doc-grid" id="docCards"></div>
+      </section>
+
+      <section class="page" id="notifications" data-title="Notifications">
+        <div class="section-title"><div><span class="mini-label">Communication layer</span><h2>Schedule, venue, payment, and substitution alerts</h2></div><p>Email or push-style notifications can be triggered from important workflow events.</p></div>
+        <div class="notification-stack" id="notificationCards"></div>
+      </section>
+
+      <section class="page" id="architecture" data-title="Architecture">
+        <div class="section-title"><div><span class="mini-label">System designer view</span><h2>Architecture approach</h2></div><p>This page is designed to convince the client you are not just a feature builder.</p></div>
+        <div class="architecture-map panel">
+          <div class="arch-node frontend"><strong>Responsive Web / PWA</strong><span>Admin dashboard · Coach mobile · Player portal</span></div>
+          <div class="arch-arrow">↓</div>
+          <div class="arch-node api"><strong>Backend API Layer</strong><span>Roles · schedules · attendance · payments · documents</span></div>
+          <div class="arch-arrow">↓</div>
+          <div class="arch-row">
+            <div class="arch-node db"><strong>Central Database</strong><span>One source of truth</span></div>
+            <div class="arch-node storage"><strong>File Storage</strong><span>Documents and forms</span></div>
+            <div class="arch-node notify"><strong>Notifications</strong><span>Email / push-style alerts</span></div>
+          </div>
+        </div>
+        <div class="architecture-copy panel">
+          <h3>Client-facing system explanation</h3>
+          <p>“The real challenge is not just building screens. It is designing a reliable operating system that replaces spreadsheets, gives coaches a simple mobile workflow, and gives management a live overview of members, attendance, payments, and schedules.”</p>
+        </div>
+      </section>
+
+      <section class="page" id="volleyball" data-title="Volleyball Fit">
+        <div class="section-title"><div><span class="mini-label">Client-facing adaptation</span><h2>How this adapts to a volleyball club</h2></div><p>Use this exact language when showing the demo link.</p></div>
+        <article class="panel pitch-panel">
+          <h3>I built this as a sport-agnostic club management system.</h3>
+          <p>The sample data uses basketball, but the operational structure is the same for a volleyball club: players, coaches, teams, training sessions, attendance tracking, payment status, documents, notifications, and admin management all follow the same core workflow.</p>
+          <p>The main goal is to replace scattered spreadsheets with one centralized system where club management and coaches can work from the same source of truth.</p>
+          <button class="primary" id="copyVolleyball">Copy this wording</button>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast">Copied client wording.</div>
+  <script src="app.js"></script>
+</body>
+</html>
